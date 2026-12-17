@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설계메이트 실무 사이트</title>
+<style>
+:root{--bg:#0a1220;--card:#111c30;--line:#22314d;--ink:#e8eef8;--sub:#9fb0cc;--acc:#2fd4b8}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:24px 16px 48px}
+h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
+.top p{color:var(--sub);margin:4px 0 16px}
+input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+input:focus{outline:2px solid var(--acc);outline-offset:1px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+h2{margin:0 0 10px;font-size:18px}h2 small{color:var(--sub);font-weight:400;font-size:14px}
+.sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.sites a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;min-height:56px}
+.sites a:hover,.sites a:focus-visible{border-color:var(--acc)}
+.sites b{display:block}.sites small{color:var(--sub)}
+.empty{color:var(--sub);text-align:center;margin-top:24px}
+footer{color:var(--sub);font-size:13px;margin-top:24px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><h1>설계메이트 <span>실무 사이트</span></h1><p>보험 실무에 필요한 공식 사이트를 모았어요. 누르면 새 창으로 열려요.</p></div>
+  <input id="q" type="search" placeholder="사이트 검색 (예: 실손24, 질병코드, 차량가액)" aria-label="사이트 검색">
+
+  <section><h2>자동차보험 <small>5곳</small></h2><div class="sites">
+    <a href="https://www.kidi.or.kr/user/car/fCarprice.do" target="_blank" rel="noopener"><span><b>차량기준가액 조회</b><small>보험개발원 차량 기준가액</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://accident.knia.or.kr" target="_blank" rel="noopener"><span><b>자동차 사고 과실비율</b><small>사고 유형별 과실비율 기준</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.carhistory.or.kr" target="_blank" rel="noopener"><span><b>카히스토리</b><small>중고차 사고이력 · 침수 조회</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.car365.go.kr" target="_blank" rel="noopener"><span><b>자동차365</b><small>자동차 생애주기 통합 서비스</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.kidi.or.kr" target="_blank" rel="noopener"><span><b>보험개발원</b><small>보험 통계 · 공시</small></span><span aria-hidden="true">↗</span></a>
+  </div></section>
+
+  <section><h2>실손 · 병원 <small>5곳</small></h2><div class="sites">
+    <a href="https://www.silson24.or.kr" target="_blank" rel="noopener"><span><b>실손24</b><small>실손보험 청구 전산</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.koicd.kr" target="_blank" rel="noopener"><span><b>질병코드 조회</b><small>질병명과 KCD 코드</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.hira.or.kr" target="_blank" rel="noopener"><span><b>건강보험심사평가원</b><small>병원 · 비급여 · 진료정보</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.nhis.or.kr" target="_blank" rel="noopener"><span><b>국민건강보험공단</b><small>건강보험 민원 · 검진 결과</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://e-insmarket.or.kr" target="_blank" rel="noopener"><span><b>보험다모아</b><small>보험상품 비교 · 공시</small></span><span aria-hidden="true">↗</span></a>
+  </div></section>
+
+  <section><h2>보험계약 · 설계사 조회 <small>5곳</small></h2><div class="sites">
+    <a href="https://cont.insure.or.kr" target="_blank" rel="noopener"><span><b>내보험 찾아줌</b><small>가입 보험 · 숨은 보험금</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://eclean.knia.or.kr" target="_blank" rel="noopener"><span><b>e-클린보험서비스</b><small>보험설계사 정보 조회</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.klia.or.kr" target="_blank" rel="noopener"><span><b>생명보험협회</b><small>생보사 상품 · 경영 공시</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.knia.or.kr" target="_blank" rel="noopener"><span><b>손해보험협회</b><small>손보사 상품 · 경영 공시</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://finlife.fss.or.kr" target="_blank" rel="noopener"><span><b>금융상품 한눈에</b><small>금융상품 비교공시</small></span><span aria-hidden="true">↗</span></a>
+  </div></section>
+
+  <section><h2>고객서류 발급 <small>3곳</small></h2><div class="sites">
+    <a href="https://www.gov.kr" target="_blank" rel="noopener"><span><b>정부24</b><small>민원서류 통합 발급</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://efamily.scourt.go.kr" target="_blank" rel="noopener"><span><b>전자가족관계등록</b><small>가족관계 · 기본 · 혼인관계증명서</small></span><span aria-hidden="true">↗</span></a>
+    <a href="https://www.hometax.go.kr" target="_blank" rel="noopener"><span><b>국세청 홈택스</b><small>소득금액 · 납세 · 사업자 증명</small></span><span aria-hidden="true">↗</span></a>
+  </div></section>
+
+  <p class="empty" id="none" hidden>찾는 사이트가 없어요.</p>
+  <footer>각 사이트는 해당 기관이 운영해요. 로그인 없이 볼 수 있는 링크 모음이에요.</footer>
+</main>
+<script>
+// links are plain HTML, so the page works even where scripts are off; this only filters them
+const q = document.getElementById('q');
+q.oninput = () => {
+  const f = q.value.trim();
+  let any = false;
+  document.querySelectorAll('section').forEach(s => {
+    let n = 0;
+    s.querySelectorAll('a').forEach(a => { const hit = !f || a.textContent.includes(f); a.hidden = !hit; if (hit) n++; });
+    s.hidden = !n; s.querySelector('small').textContent = n + '곳'; any = any || n > 0;
+  });
+  document.getElementById('none').hidden = any;
+};
+</script>
+</body>
+</html>
